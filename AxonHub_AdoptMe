@@ -1,4 +1,4 @@
-local UI_LIBRARY_URL = "https://cdn.project-reverse.org/wave-ui.luau"
+local UI_LIBRARY_URL = "https://raw.githubusercontent.com/UglySource/Sources/refs/heads/main/UILibrary's/WaveUiAXON"
 
 -- Application logic loads the UI library into its scoped environment.
 
